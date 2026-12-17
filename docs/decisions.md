@@ -50,7 +50,7 @@ Exo 2, Montserrat 둘 다 Google Fonts에 있음. next/font는 빌드할 때 폰
 페이지를 그릴 때가 아니라 브라우저가 /api/background를 칠 때만 호출.
 이유는 서버 컴포넌트에서 페이지를 그려버리면 nextjs가 그 결과를 미리 그려서 저장하고 브라우저마다 랜덤이 안되고, 브라우저에 고정이 안됨-> 브라우저가 먼저 저장된 게 있는지 보고 없을때만 호출
 
-## 8. 입력 창 placeholeder (12/17)
+## 8. 입력 창 placeholder (12/17)
 
 왼쪽 안쪽 여백이 없어서 글자가 테두리에 붙음, 명세서에 없어서 pl-4로 정함.
 
@@ -60,4 +60,4 @@ Exo 2, Montserrat 둘 다 Google Fonts에 있음. next/font는 빌드할 때 폰
 
 ## 10. 입력 폼 분리
 
-처음에는 background.tsx에 같이 두었으나 상태가 여러 개 생겨서 길어질 것을 예방해 SubscribeFrom.tsx로 분리하고 "use client"로 만든뒤 background.tsx로 불러오는 식으로 변경
+처음에는 background.tsx에 같이 두었으나 상태가 여러 개 생겨서 길어질 것을 예방해 SubscribeForm.tsx로 분리하고 "use client"로 만든뒤 background.tsx로 불러오는 식으로 변경
