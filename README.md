@@ -1,36 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Newsletter Landing
 
-## Getting Started
+디플루이드 프론트엔드 과제
 
-First, run the development server:
+- 배포: (Vercel 주소)
+- 실행: `npm install` → `.env.local`에 `UNSPLASH_ACCESS_KEY=키` → `npm run dev`
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 구현한 것
+1. 프로필 카드 랜덤 배치
+2. 배경 이미지 API (새로고침해도 유지)
+3. 이메일 입력 검증
+4. 대륙·연도 범위 필터, 결과 없음 화면
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 기술
+Next.js 16, React 19, TypeScript, Tailwind CSS v4
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 기록
+- 결정 기록: docs/decisions.md
+- AI 사용 기록: docs/ai-log.md
